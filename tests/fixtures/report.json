@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "primary": "anthropic",
+  "entries": [
+    {
+      "id": "anthropic", "name": "anthropic", "brand": "anthropic", "display_name": "Claude", "plan": "Max",
+      "status": "ready", "error": null, "stale": false, "fetched_at": "2026-12-31T16:01:34.681792500Z",
+      "metrics": [
+        {"label": "Session (5h)", "percent": 9, "value": "9%", "headline": "percent", "severity": "low", "detail": "", "reset_at": "2026-12-31T19:30:00Z", "window_secs": 18000, "elapsed_percent": 30},
+        {"label": "Weekly (7d)", "percent": 12, "percent_precise": 12.5, "value": "12.5%", "headline": "percent", "severity": "low", "detail": "", "reset_at": "2027-01-03T09:00:00Z", "window_secs": 604800, "elapsed_percent": 61}
+      ],
+      "sections": [{"type": "spacer"}]
+    },
+    {
+      "id": "supergrok", "name": "supergrok", "brand": "supergrok", "display_name": "SuperGrok", "plan": "SuperGrok",
+      "status": "ready", "error": null, "stale": true, "fetched_at": "2026-12-31T12:00:00Z",
+      "metrics": [
+        {"label": "Weekly usage", "percent": 9, "value": "9%", "headline": "percent", "severity": "low", "detail": "", "reset_at": "2027-01-06T11:38:05.413Z", "window_secs": 604800},
+        {"label": "Cursor", "group": "Breakdown", "percent": 6, "value": "6%", "headline": "percent", "severity": "low", "detail": "", "reset_at": null},
+        {"label": "Grok Chat", "group": "Breakdown", "percent": 2, "value": "2%", "headline": "percent", "severity": "low", "detail": "", "reset_at": null}
+      ],
+      "sections": [{"type": "text", "label": "Prepaid API", "value": "$20.00"}, {"type": "text", "label": "HTTP 503", "value": "service unavailable"}]
+    },
+    {
+      "id": "antigravity", "name": "antigravity", "brand": "antigravity", "display_name": "Antigravity", "plan": "Pro",
+      "status": "ready", "error": null, "stale": false, "fetched_at": "2026-12-31T16:01:40Z",
+      "metrics": [
+        {"label": "Gemini", "percent": 4, "value": "4%", "headline": "percent", "severity": "low", "detail": "", "reset_at": "2026-12-31T21:01:40Z", "window_secs": 18000},
+        {"label": "Claude & GPT OSS", "percent": 0, "value": "0%", "headline": "percent", "severity": "low", "detail": "", "reset_at": null, "window_secs": 18000},
+        {"label": "Gemini", "percent": 31, "value": "31%", "headline": "percent", "severity": "low", "detail": "", "reset_at": "2027-01-02T21:55:25Z", "window_secs": 604800},
+        {"label": "Claude & GPT OSS", "percent": 0, "value": "0%", "headline": "percent", "severity": "low", "detail": "", "reset_at": null, "window_secs": 604800}
+      ],
+      "sections": [{"type": "text", "label": "Session", "value": ""}]
+    },
+    {
+      "id": "cursor", "name": "cursor", "brand": "cursor", "display_name": "Cursor", "plan": "Pro",
+      "status": "ready", "error": null, "stale": false, "fetched_at": "2026-12-31T16:01:40Z",
+      "metrics": [
+        {"label": "Included", "percent": 55, "value": "55%", "headline": "percent", "severity": "mid", "detail": "", "reset_at": "2027-01-12T00:00:00Z"},
+        {"label": "On-Demand", "percent": 25, "value": "$1.25 / $5.00", "headline": "value", "severity": "low", "detail": "", "reset_at": null}
+      ],
+      "sections": []
+    },
+    {
+      "id": "deepseek", "name": "deepseek", "brand": "deepseek", "display_name": "DeepSeek", "plan": null,
+      "status": "ready", "error": null, "stale": false, "fetched_at": "2026-12-31T16:01:40Z",
+      "metrics": [{"label": "Balance", "percent": 10, "value": "$1,234.50", "headline": "value", "severity": "low", "detail": "", "reset_at": null}],
+      "sections": []
+    },
+    {
+      "id": "copilot", "name": "copilot", "brand": "copilot", "display_name": "GitHub Copilot", "plan": null,
+      "status": "error", "error": "not signed in", "stale": false, "fetched_at": null, "metrics": [], "sections": []
+    }
+  ]
+}

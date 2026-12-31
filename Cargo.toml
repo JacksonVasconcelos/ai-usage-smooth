@@ -1,0 +1,43 @@
+[package]
+name = "ai-usage-smooth"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.90"
+description = "AI plan limits from ai-usagebar on the bar of the Smooth shell for Windows 11"
+license = "MIT"
+repository = "https://github.com/JacksonVasconcelos/ai-usage-smooth"
+readme = "README.md"
+publish = false
+default-run = "ai-usage-smooth"
+
+[lib]
+name = "ai_usage_smooth"
+
+# The command line.
+[[bin]]
+name = "ai-usage-smooth"
+path = "src/main.rs"
+
+# The same loop without a console window, for starting with Windows.
+[[bin]]
+name = "ai-usage-smooth-agent"
+path = "src/bin/agent.rs"
+
+[dependencies]
+# The usage engine (MIT, by akitaonrails). Pinned: its library API is not covered by semver.
+ai-usagebar = "=1.64.0"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt", "time", "net"] }
+toml = "0.9"
+toml_edit = "0.23"
+
+[target.'cfg(windows)'.dependencies]
+winreg = "0.55"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
