@@ -1,5 +1,8 @@
 # ai-usage-smooth
 
+<img width="775" height="1079" alt="image" src="https://github.com/user-attachments/assets/352921b9-2a89-47e1-aa67-3d0bc25d1cb5" />
+
+
 The limits of your AI subscriptions on the bar of [Smooth](https://github.com/fursonek/smooth), the shell for Windows 11: a ring for each account, and on a
 click every limit with its reset and its pace. Claude, Codex, Copilot, SuperGrok, Antigravity, Cursor, OpenRouter and everything else
 [ai-usagebar](https://github.com/akitaonrails/ai-usagebar) can read.
